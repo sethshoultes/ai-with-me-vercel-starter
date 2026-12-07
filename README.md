@@ -28,3 +28,7 @@ notes never pass through your site. Your connected apps are listed on your AI Wi
 
 `npm test` checks the catalog file is the same as the one AI With Me serves. If it ever changes, download it again from
 <https://mcp.ai-with-me.com/.well-known/ai-catalog.json> into `public/.well-known/`.
+
+## License
+
+MIT. Your site is yours: change it, keep it, publish it as you like.
