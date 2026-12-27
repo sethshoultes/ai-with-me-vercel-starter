@@ -5,8 +5,13 @@ updates:
     schedule:
       interval: weekly
     # React and React DOM must be the same version, so they always move in one pull.
+    # A group covers either regular or security updates, never both, so there are two.
     groups:
       react:
+        applies-to: version-updates
+        patterns: ["react", "react-dom"]
+      react-security:
+        applies-to: security-updates
         patterns: ["react", "react-dom"]
   - package-ecosystem: github-actions
     directory: /
