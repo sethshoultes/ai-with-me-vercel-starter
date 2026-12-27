@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # React and React DOM must be the same version, so they always move in one pull.
+    groups:
+      react:
+        patterns: ["react", "react-dom"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
